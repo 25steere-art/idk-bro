@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="music_playable_play" id="lb?L_rFKfoo8PXm@TvUs" disabled-reasons="pxt_automatic_disabled" x="363" y="-532"><field name="playbackMode">music.PlaybackMode.UntilDone</field></block><block type="device_button_event" id="w=wC+(h(A!@lb?CF%f]%" x="273" y="-32"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="10PPJ5eyjQCFi#[HU$hl"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field></block></statement></block><block type="device_forever" id="tEZAkl)AJR0MX!pa0rl-" x="0" y="0"><statement name="HANDLER"><block type="basic_show_arrow" id="?*^C869~_?RXvh*cHA?~"><value name="i"><shadow type="device_arrow" id="rRKt;JLdQ6?;Pvu+D2R:"><field name="arrow">ArrowNames.North</field></shadow></value></block></statement></block><block type="device_button_event" id="5`#E)QmX`2AC|l`:Rsee" x="1854" y="151"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="]_r*7e)EL(-@^kr*vOo="><field name="LEDS">`
+        # # . # # 
+        # # . # # 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field></block></statement></block><block type="device_button_event" id="oq2a1|TG74M27H/1j9^9" x="507" y="335"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_print_message" id="BMEMD20=5|qbQd|J$@b;"><value name="text"><shadow type="text" id="Ie9IBmu7`As)cyIEn2zK"><field name="TEXT">--------------------------------------------___-_-------____________________________</field></shadow></value></block></statement></block></xml>
